@@ -18,6 +18,8 @@
  * @license GNU Public License V2.0
  */
 declare(strict_types=1);
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
+
 
 class ZenxPaymentFeeManager
 {

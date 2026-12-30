@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && !is_file('includes/application_top.php')) { die('Illegal Access'); }
 /**
  * zenX Payment Fee — admin rules manager.
  * Dashboard / Payment Rules / Settings / Test Calculator / Help.
